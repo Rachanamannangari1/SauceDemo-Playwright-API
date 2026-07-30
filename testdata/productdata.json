@@ -1,0 +1,24 @@
+[
+  {
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "products": [
+      "Sauce Labs Backpack",
+      "Sauce Labs Bike Light"
+    ],
+    "count":"2"
+  },
+  {
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "products": [
+      "Sauce Labs Fleece Jacket"
+    ],
+    "count":"1",
+    "producttoadd":[
+      "Sauce Labs Backpack",
+      "Sauce Labs Bike Light"
+    ]
+
+  }
+]

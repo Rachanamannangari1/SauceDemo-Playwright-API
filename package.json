@@ -1,0 +1,19 @@
+{
+  "name": "playwritetest",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {"test": "playwright test",
+  "smoke": "playwright test --grep \"@smoke\"",
+  "regression": "playwright test --grep \"@regression\"",
+  "smoke:regression": "playwright test --grep \"@smoke|@regression\"",
+  "report": "playwright show-report"},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.0.1"
+  }
+}
